@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A hajszakértő megdöbbentő felfedezése – HajEgészség Magazin</title>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,400;0,700;1,400&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- META PIXEL -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1096550742652708');
+fbq('track','PageView');
+</script>
+<!-- GA4 — REPLACE G-XXXXXXXXXX -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Source Sans 3',sans-serif;background:#fff;color:#222;font-size:16px;line-height:1.7;}
+a{color:#c0392b;text-decoration:underline;}
+
+/* ── Masthead ── */
+.masthead{border-bottom:2px solid #222;padding:10px 20px;display:flex;align-items:center;justify-content:space-between;}
+.masthead__logo{font-family:'Merriweather',serif;font-size:22px;font-weight:700;color:#222;letter-spacing:-.5px;}
+.masthead__logo span{color:#2ecc71;font-size:12px;display:block;font-family:'Source Sans 3',sans-serif;letter-spacing:.1em;text-transform:uppercase;font-weight:700;}
+.masthead__date{font-size:12px;color:#888;}
+
+/* ── Breadcrumb ── */
+.breadcrumb{background:#f5f5f5;padding:8px 20px;font-size:12px;color:#888;}
+.breadcrumb a{color:#888;text-decoration:none;}
+.breadcrumb a:hover{color:#222;}
+
+/* ── Layout ── */
+.page{max-width:1100px;margin:0 auto;padding:24px 20px;display:grid;grid-template-columns:1fr 300px;gap:40px;align-items:start;}
+
+/* ── Article ── */
+.article__kicker{font-size:13px;font-weight:700;text-decoration:underline;margin-bottom:8px;color:#222;}
+.article__headline{font-family:'Merriweather',serif;font-size:32px;font-weight:700;line-height:1.25;margin-bottom:12px;color:#111;}
+.article__subhead{font-size:18px;font-style:italic;color:#555;margin-bottom:20px;line-height:1.5;}
+.article__meta{display:flex;align-items:center;gap:12px;border-top:1px solid #ddd;border-bottom:1px solid #ddd;padding:12px 0;margin-bottom:24px;}
+.article__avatar{width:40px;height:40px;border-radius:50%;background:#ddd;display:flex;align-items:center;justify-content:center;font-size:18px;flex-shrink:0;}
+.article__author{font-size:13px;font-weight:700;color:#222;}
+.article__byline{font-size:12px;color:#888;}
+.article__verified{color:#2ecc71;font-size:11px;}
+
+.before-after{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin:24px 0;border-radius:8px;overflow:hidden;}
+.before-after__img{aspect-ratio:3/4;display:flex;align-items:flex-end;justify-content:center;font-size:13px;font-weight:800;color:white;padding:12px;text-shadow:0 1px 3px rgba(0,0,0,.5);}
+.before-after__img--before{background:linear-gradient(135deg,#c8b4a0,#a89080);}
+.before-after__img--after{background:linear-gradient(135deg,#a0c8b4,#80a890);}
+
+.article p{margin-bottom:16px;font-size:16px;line-height:1.75;color:#333;}
+.article p strong{color:#111;}
+.article__pull-quote{border-left:4px solid #2ecc71;background:#f9fdf9;padding:16px 20px;margin:28px 0;font-family:'Merriweather',serif;font-size:18px;font-style:italic;color:#2a6a2a;line-height:1.5;}
+.article__highlight{background:#fffde7;border:1px solid #f9e000;padding:16px 20px;margin:24px 0;border-radius:4px;}
+.article__highlight p{margin:0;font-size:15px;}
+.article__subheading{font-family:'Merriweather',serif;font-size:20px;font-weight:700;margin:32px 0 12px;}
+.mid-cta{background:#f0f9f0;border:2px solid #2ecc71;border-radius:8px;padding:24px;margin:32px 0;text-align:center;}
+.mid-cta__title{font-size:20px;font-weight:800;color:#111;margin-bottom:8px;}
+.mid-cta__sub{font-size:14px;color:#555;margin-bottom:16px;}
+.btn-article{display:inline-block;background:#c0392b;color:white;font-size:16px;font-weight:800;padding:14px 32px;border-radius:4px;text-decoration:none;letter-spacing:.03em;transition:background .2s;}
+.btn-article:hover{background:#a93226;color:white;}
+.article__disclaimer{font-size:11px;color:#aaa;border-top:1px solid #eee;padding-top:16px;margin-top:40px;line-height:1.6;}
+
+/* ── Sidebar ── */
+.sidebar{position:sticky;top:20px;}
+.sidebar-card{border:1px solid #ddd;border-radius:4px;overflow:hidden;}
+.sidebar-card__header{background:#333;color:white;text-align:center;padding:12px;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;}
+.sidebar-card__product{background:#f5f5f5;padding:20px;text-align:center;}
+.sidebar-card__badges{display:flex;flex-direction:column;gap:8px;align-items:center;margin-bottom:16px;}
+.badge-circle{width:72px;height:72px;border-radius:50%;background:#2ecc71;color:white;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:11px;font-weight:800;text-transform:uppercase;text-align:center;line-height:1.2;}
+.sidebar-card__product-name{font-size:14px;font-weight:700;color:#333;margin-bottom:8px;}
+.sidebar-card__product-desc{font-size:13px;color:#666;margin-bottom:16px;line-height:1.5;}
+.btn-sidebar{display:block;background:#f5a623;color:#111;font-size:18px;font-weight:800;text-align:center;padding:16px;text-decoration:none;transition:background .2s;letter-spacing:.02em;}
+.btn-sidebar:hover{background:#e6951a;color:#111;}
+.sidebar-stars{padding:12px;background:#fff;text-align:center;border-top:1px solid #ddd;}
+.sidebar-stars__rating{color:#f5a623;font-size:20px;letter-spacing:2px;}
+.sidebar-stars__text{font-size:12px;color:#666;font-style:italic;margin-top:6px;line-height:1.5;}
+.sidebar-review{padding:12px;background:#fff;border-top:1px solid #ddd;font-size:12px;color:#555;font-style:italic;line-height:1.5;}
+.sidebar-review strong{color:#222;font-style:normal;display:block;margin-bottom:2px;}
+.sidebar-secure{padding:8px;background:#f9f9f9;border-top:1px solid #eee;text-align:center;font-size:11px;color:#888;display:flex;align-items:center;justify-content:center;gap:4px;}
+
+/* ── Footer ── */
+.footer{border-top:1px solid #ddd;padding:20px;text-align:center;font-size:11px;color:#aaa;margin-top:40px;}
+
+@media(max-width:768px){
+  .page{grid-template-columns:1fr;}
+  .sidebar{position:static;}
+  .article__headline{font-size:24px;}
+}
+</style>
+</head>
+<body>
+
+<!-- MASTHEAD -->
+<div class="masthead">
+  <div>
+    <div class="masthead__logo">HajEgészség Magazin<span>Egészség · Szépség · Életmód</span></div>
+  </div>
+  <div class="masthead__date">2026. március 24., hétfő</div>
+</div>
+<div class="breadcrumb">
+  <a href="#">Főoldal</a> &rsaquo; <a href="#">Hajápolás</a> &rsaquo; <a href="#">Termékajánlók</a> &rsaquo; Szakértői vélemény
+</div>
+
+<div class="page">
+
+  <!-- ARTICLE -->
+  <article class="article">
+    <div class="article__kicker">Hajszakértő vizsgálja meg:</div>
+    <h1 class="article__headline">Ez az oka annak, hogy a hajad soha nem lesz igazán fényes — és amit megtehetsz ellene (azonnal)</h1>
+    <div class="article__subhead">Hogyan szabadultam meg végre a matt, száraz hajtól — teljesen természetes módon, 2 hét alatt</div>
+
+    <div class="article__meta">
+      <div class="article__avatar">👩</div>
+      <div>
+        <div class="article__author">Kovács Réka | Hajápolási szakértő <span class="article__verified">✓ Ellenőrzött szerző</span></div>
+        <div class="article__byline">Írta: 2026. március 20. &nbsp;|&nbsp; Frissítve: 2026. március 24.</div>
+      </div>
+    </div>
+
+    <div class="before-after">
+      <div class="before-after__img before-after__img--before">ELŐTTE</div>
+      <div class="before-after__img before-after__img--after">UTÁNA — 14 NAP</div>
+    </div>
+
+    <p>Évekig küzdöttem azzal, hogy a hajam soha nem néz ki úgy, mint a reklámokban. Mindig <strong>száraz, matt és élettelen volt</strong> — hiába próbáltam ki a drága szalonkezeléseket, a különféle maszkokat, az olajokat.</p>
+
+    <p>Aztán egy kolléganőm, aki hajápolási szakértőként dolgozik, elmondta nekem valamit, amit addig senki sem mondott: <strong>a legtöbb hajbalzsam valójában nem a hajfelszínt kezeli, hanem csak lerakódik rá.</strong></p>
+
+    <div class="article__pull-quote">"A haj fényessége nem kozmetikumok kérdése — hanem a hajfelszín simaságáé. Ha a pikkelyek nyitva vannak, semmi sem fog ragyogni."</div>
+
+    <p>Ez volt az az információ, ami mindent megváltoztatott. Elkezdtem utánaolvasni, és rájöttem: <strong>nem a hajam a hibás</strong>. Csak a rossz termékeket használtam.</p>
+
+    <div class="article__subheading">Mit keres egy hajszakértő egy balzsamban?</div>
+
+    <p>Megkérdeztem több szakértőt is, és mindannyian ugyanazokat az összetevőket emelték ki: <strong>tengeri kivonatokat a hidratáláshoz, niacinamidot a fényért</strong>, és egy olyan formulát, amely valóban kisimítja a hajfelszínt — nem csak bevonja.</p>
+
+    <div class="article__highlight">
+      <p>⚡ <strong>Ez az, amitől a hajad tükörfényű lehet:</strong> A pikkelyszerű hajfelszín akkor simul le, ha megfelelő pH-értékű, tengeri kivonatokban gazdag terméket használsz rendszeresen. A Khloé Glossy Mirror Balzsam pontosan erre lett fejlesztve.</p>
+    </div>
+
+    <p>Kétkedve kezdtem el tesztelni a <strong>Khloé Glossy Mirror Balzsamot</strong>. Az első mosás után feltűnt valami — a hajam könnyebben kefélhetővé vált. A második után már látni lehetett a különbséget. A tizennegyedik napra <strong>valóban tükörfényű lett</strong>.</p>
+
+    <p>Nem túlzás. Nem szűrő. Csak sima, fényes, egészséges haj.</p>
+
+    <div class="article__subheading">Mi teszi különlegessé?</div>
+
+    <p>Megnéztem az összetevőlistát és meglepődtem: <strong>100% természetes hatóanyagok, vegán formula, CPNP regisztrált</strong>. Nincs szilikon, nincs parabén, nincs olyan anyag, ami hosszú távon károsítaná a hajat.</p>
+
+    <p>A tengeri kivonat (Cystoseira Compressa, Palmaria Palmata) és a niacinamid kombinációja az, ami igazán működik: az egyik hidratál és erősít, a másik visszaadja a fényt és kisimítja a felszínt.</p>
+
+    <div class="mid-cta">
+      <div class="mid-cta__title">Ellenőrizd a készletet — 38% kedvezménnyel</div>
+      <div class="mid-cta__sub">Limitált tavaszi akció — 7.499 Ft (volt: 12.099 Ft)</div>
+      <a href="#" class="btn-article" onclick="fbq('track','AddToCart',{value:7499,currency:'HUF'});gtag('event','add_to_cart',{value:7499,currency:'HUF'})">Megnézem a terméket →</a>
+    </div>
+
+    <div class="article__subheading">Az eredmény 14 nap után</div>
+
+    <p>Összefoglalva: <strong>fényesebb haj, simább tapintás, kevesebb töredezés</strong>. A legmeglepőbb? A haj közben nem elnehezedett — ami a legtöbb balzsammal problémát szokott okozni.</p>
+
+    <p>Ha te is évek óta küzdesz a fénytelen, száraz hajjal — <strong>én ezt ajánlom elsőként kipróbálni.</strong></p>
+
+    <div class="article__disclaimer">
+      * Ez a cikk szerkesztői véleményt tartalmaz, és szponzorált linket is. Az eredmények egyénenként eltérhetnek. Az összetevőkkel kapcsolatos részletes információ a gyártó weboldalán található. Ez a tartalom nem minősül orvosi tanácsadásnak.
+    </div>
+  </article>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-card">
+      <div class="sidebar-card__header">⚡ Limitált időszakos ajánlat</div>
+      <div class="sidebar-card__product">
+        <div style="display:flex;justify-content:center;gap:8px;margin-bottom:16px;">
+          <div class="badge-circle">38%<br>KEDV.</div>
+          <div class="badge-circle" style="background:#333;">365<br>NAPOS<br>GARANCIA</div>
+          <div class="badge-circle" style="background:#27ae60;">100%<br>TERMÉS-<br>ZETES</div>
+        </div>
+        <div style="width:120px;height:120px;background:linear-gradient(145deg,#e8e5e0,#d8d4ce);border-radius:50%;margin:0 auto 16px;display:flex;align-items:center;justify-content:center;font-size:28px;">🧴</div>
+        <div class="sidebar-card__product-name">Khloé Glossy Mirror Balzsam 250 ml</div>
+        <div style="margin-bottom:12px;">
+          <span style="font-size:24px;font-weight:800;color:#111;">7.499 Ft</span>&nbsp;
+          <span style="font-size:16px;color:#aaa;text-decoration:line-through;">12.099 Ft</span>
+        </div>
+        <div class="sidebar-card__product-desc">Tükörfényű, selymes hajért. Tengeri kivonatokkal és niacinamiddal. Vegán · CPNP regisztrált.</div>
+      </div>
+      <a href="#" class="btn-sidebar" onclick="fbq('track','AddToCart',{value:7499,currency:'HUF'})">ELLENŐRIZD A KÉSZLETET</a>
+      <div class="sidebar-stars">
+        <div class="sidebar-stars__rating">★★★★★</div>
+        <div class="sidebar-stars__text">"Tényleg tükörfényű lett a hajam az első használat után!"</div>
+      </div>
+      <div class="sidebar-review">
+        <strong>Tina S. — ellenőrzött vásárló</strong>
+        "Már az első mosás után feltűnt a különbség. Ajánlom mindenkinek!"
+      </div>
+      <div class="sidebar-review">
+        <strong>Éva K. — ellenőrzött vásárló</strong>
+        "Végre egy balzsam, ami valóban működik és nem nehezíti el a hajat."
+      </div>
+      <div class="sidebar-secure">🔒 Biztonságos vásárlás · 30 napos visszaküldés</div>
+    </div>
+  </aside>
+
+</div>
+
+<div class="footer">
+  © 2026 HajEgészség Magazin · Ez a cikk szponzorált tartalmat tartalmaz · <a href="#">Adatvédelmi irányelvek</a> · <a href="#">Impresszum</a>
+</div>
+
+<script>
+window.addEventListener('load',()=>{
+  if(typeof fbq!=='undefined') fbq('track','ViewContent',{value:7499,currency:'HUF',content_name:'Advertorial - Glossy Mirror'});
+  if(typeof gtag!=='undefined') gtag('event','view_item',{value:7499,currency:'HUF'});
+});
+</script>
+</body>
+</html>
